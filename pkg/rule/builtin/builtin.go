@@ -15,6 +15,7 @@ func Register(reg *rule.Registry) {
 	reg.Register(FencedCodeLanguage{})
 	reg.Register(NoAltText{})
 	reg.Register(NoForbiddenSymbols{})
+	reg.Register(NoTrailingPeriod{})
 	reg.Register(NoTrailingSpaces{})
 	reg.Register(NoBrokenAnchor{})
 	reg.Register(ListMarkerIndent{})
