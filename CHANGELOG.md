@@ -6,6 +6,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.10.0] - 2027-01-01
+
 ### Added
 - The built-in `no-trailing-period` rule reports a line of Markdown text that ends in a period. It skips ellipses, fenced and inline code, markup and a bare list marker (`1.`). The fix removes the period and is unsafe, so it needs `--unsafe-fixes`.
 
